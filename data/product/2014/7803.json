@@ -1,0 +1,1 @@
+{"imports":{"PHL":4212,"CAN":0,"SLB":2,"HKG":1,"S19":0,"MAR":47,"MYS":710,"CZE":92,"THA":66,"BRB":0,"MEX":124,"JPN":3386},"exports":{"CAN":12,"PHL":4379,"MYS":33,"THA":18,"CHN":283,"AUS":0,"ESP":24,"JPN":463,"KOR":2675,"HKG":277,"FRA":23,"S19":366,"DEU":0,"SGP":87},"flows":[["KOR","PHL",2675],["PHL","JPN",3386]]}

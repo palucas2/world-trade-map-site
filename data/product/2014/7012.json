@@ -1,0 +1,1 @@
+{"imports":{"DEU":33,"MAR":2,"USA":17,"THA":8,"PHL":321,"JPN":7224,"SLB":1,"AUS":5,"IRL":0,"SGP":8272,"HKG":10596,"VNM":3,"CHN":1759,"LSO":0,"NLD":150,"FIN":0},"exports":{"PHL":28068,"DEU":0,"CHN":320,"NZL":0,"GBR":3,"AUS":1,"ZAF":0},"flows":[["PHL","JPN",7224],["PHL","SGP",8272],["PHL","HKG",10596],["PHL","CHN",1759]]}
